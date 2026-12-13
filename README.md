@@ -6,6 +6,13 @@
   <a href="https://github.com/alankolett?tab=repositories"><strong>Repositories</strong></a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./media/projects/signal.gif">
+    <img src="./media/projects/signal.png" width="284" height="24" alt="">
+  </picture>
+</p>
+
 ## ![About me](./media/profile.png)
 
 I’m **Alan Kolett**. I study cybersecurity at Symbiosis Skills and Professional University in Pune, India, and I’m a **Cloud Security & Innovation Associate** with AWS SBG.
@@ -22,40 +29,62 @@ I build web apps and security tools. I’m especially curious about what makes a
 
 ## ![Security](./media/security.png)
 
-### [PhishGuard Pro](https://github.com/alankolett/PhishGuard-Pro)
+### <img src="./media/projects/phishguard-pro.svg" width="32" height="32" align="middle" alt=""> &nbsp;[PhishGuard Pro](https://github.com/alankolett/PhishGuard-Pro)
 
-Give PhishGuard a link, an email or a QR code and it explains what looks suspicious. PhishGuard’s FastAPI backend brings together domain records, certificate checks and reputation reports from VirusTotal and Google Safe Browsing.
+Checks links, emails and QR codes, then explains the warning signs.
 
-### [SENTINEL](https://github.com/alankolett/Sentinel)
+### <img src="./media/projects/sentinel.svg" width="32" height="32" align="middle" alt=""> &nbsp;[SENTINEL](https://github.com/alankolett/Sentinel)
 
-We group network traffic into ten-second windows and try to predict signs of an intrusion twenty seconds ahead. Our benchmark covers one day of recorded traffic. I’m interested in how those forecasts hold up when normal traffic changes.
+Tests 20-second intrusion forecasts using a day of recorded network traffic.
 
-**[TrustLens](https://github.com/alankolett/TrustLens)** · Helps people recognize common scams on mobile.<br>
-**[Asset Hunter](https://github.com/alankolett/Asset-Hunter)** · Tracks suspected misuse of sports footage.<br>
-**[CodeAlpha](https://github.com/alankolett/codealpha_tasks)** · Cybersecurity exercises.
+### <img src="./media/projects/trustlens.svg" width="32" height="32" align="middle" alt=""> &nbsp;[TrustLens](https://github.com/alankolett/TrustLens)
+
+Helps people spot common scams on their phones.
+
+### <img src="./media/projects/asset-hunter.svg" width="32" height="32" align="middle" alt=""> &nbsp;[Asset Hunter](https://github.com/alankolett/Asset-Hunter)
+
+Tracks suspected misuse of sports footage.
+
+### <img src="./media/projects/codealpha_tasks.svg" width="32" height="32" align="middle" alt=""> &nbsp;[CodeAlpha](https://github.com/alankolett/codealpha_tasks)
+
+A collection of cybersecurity exercises.
 
 ## ![AI & decisions](./media/ai.png)
 
-### [Cutoff](https://github.com/alankolett/Campaign-intelligent-agent)
+### <img src="./media/projects/campaign-intelligent-agent.svg" width="32" height="32" align="middle" alt=""> &nbsp;[Cutoff](https://github.com/alankolett/Campaign-intelligent-agent)
 
-**When should a campaign leave money unspent?** I built Cutoff to compare the options under a fixed budget.
+Compares ad plans city by city and shows when to leave budget unspent.
 
-In one simulation, the average across Seattle and Boston hides a high projected uninstall rate in Seattle. Applying each city’s limit changes the plan and leaves $20 of $120 unspent. A local language model routes the question and Python checks the numbers.
+### <img src="./media/projects/iris-3.0.svg" width="32" height="32" align="middle" alt=""> &nbsp;[IRIS](https://github.com/alankolett/Iris-3.0)
 
-**[IRIS](https://github.com/alankolett/Iris-3.0)** · A Python backend and TypeScript interface. Earlier versions include [Iris AI](https://github.com/alankolett/Iris-ai) and [IRIS 2.0](https://github.com/alankolett/Iris-2.0).
+Pairs a Python backend with a TypeScript interface.<br>
+Earlier versions · [Iris AI](https://github.com/alankolett/Iris-ai) · [IRIS 2.0](https://github.com/alankolett/Iris-2.0)
 
-**[Permit AI](https://github.com/alankolett/permit_ai)** · Checks building plans against local requirements before submission.<br>
-**[FinSense AI](https://github.com/alankolett/FinSense-AI)** · Guides bank customers through onboarding and product selection.<br>
-**[TalentGraph](https://github.com/alankolett/TalentGraph)** · A prototype for ranking candidates.
+### <img src="./media/projects/permit_ai.svg" width="32" height="32" align="middle" alt=""> &nbsp;[Permit AI](https://github.com/alankolett/permit_ai)
+
+Checks building plans against local rules before submission.
+
+### <img src="./media/projects/finsense-ai.svg" width="32" height="32" align="middle" alt=""> &nbsp;[FinSense AI](https://github.com/alankolett/FinSense-AI)
+
+Guides bank customers through onboarding and product selection.
+
+### <img src="./media/projects/talentgraph.svg" width="32" height="32" align="middle" alt=""> &nbsp;[TalentGraph](https://github.com/alankolett/TalentGraph)
+
+A prototype for ranking job candidates.
 
 ## ![Apps & tools](./media/apps.png)
 
-### [MediQueue](https://github.com/alankolett/MediQueue)
+### <img src="./media/projects/mediqueue.svg" width="32" height="32" align="middle" alt=""> &nbsp;[MediQueue](https://github.com/alankolett/MediQueue)
 
-If you’re fourth in line at a clinic, do you have time to step out for coffee? MediQueue estimates the wait from the length of recent consultations and the number of people in line. Socket.IO keeps the reception desk and patient screens in sync as the line moves.
+Estimates clinic wait times from the queue length and recent consultations.
 
-**[FluxDrive](https://github.com/alankolett/FluxDrive)** · A desktop app for converting, inspecting and protecting files.<br>
-**[PayPulse](https://github.com/alankolett/PayPulse)** · A finance app prototype.
+### <img src="./media/projects/fluxdrive.svg" width="32" height="32" align="middle" alt=""> &nbsp;[FluxDrive](https://github.com/alankolett/FluxDrive)
+
+Converts, inspects and protects files in one desktop app.
+
+### <img src="./media/projects/paypulse.svg" width="32" height="32" align="middle" alt=""> &nbsp;[PayPulse](https://github.com/alankolett/PayPulse)
+
+A finance app prototype built with TypeScript.
 
 ---
 
