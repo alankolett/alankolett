@@ -27,15 +27,19 @@ I build web apps and security tools. I’m especially curious about what makes a
 
 **My stack** &nbsp; `Python` `TypeScript` `FastAPI` `React` `PostgreSQL` `Docker`
 
+## Project showcase
+
+<table width="100%"><tr><td width="32%" align="center"><a href="https://github.com/alankolett/Sentinel"><img src="./media/cards/sentinel.png" width="114" alt=""></a></td><td valign="middle"><a href="https://github.com/alankolett/Sentinel"><strong>SENTINEL</strong></a><br>Tests <strong>20-second</strong> intrusion forecasts on one day of network traffic.</td></tr></table>
+
+<table width="100%"><tr><td width="32%" align="center"><a href="https://github.com/alankolett/Campaign-intelligent-agent"><img src="./media/cards/cutoff.png" width="114" alt=""></a></td><td valign="middle"><a href="https://github.com/alankolett/Campaign-intelligent-agent"><strong>Cutoff</strong></a><br>Keeps <strong>&#36;20 of &#36;120</strong> unspent in a two-city ad simulation.</td></tr></table>
+
+<table width="100%"><tr><td width="32%" align="center"><a href="https://github.com/alankolett/MediQueue"><img src="./media/cards/queue.png" width="114" alt=""></a></td><td valign="middle"><a href="https://github.com/alankolett/MediQueue"><strong>MediQueue</strong></a><br>Estimates clinic waits from queue length and recent consultation times.</td></tr></table>
+
 ## ![Security](./media/security.png)
 
 ### <img src="./media/projects/phishguard-pro.svg" width="32" height="32" align="middle" alt=""> &nbsp;[PhishGuard Pro](https://github.com/alankolett/PhishGuard-Pro)
 
 Checks links, emails and QR codes, then explains the warning signs.
-
-### <img src="./media/projects/sentinel.svg" width="32" height="32" align="middle" alt=""> &nbsp;[SENTINEL](https://github.com/alankolett/Sentinel)
-
-Tests 20-second intrusion forecasts using a day of recorded network traffic.
 
 ### <img src="./media/projects/trustlens.svg" width="32" height="32" align="middle" alt=""> &nbsp;[TrustLens](https://github.com/alankolett/TrustLens)
 
@@ -50,10 +54,6 @@ Tracks suspected misuse of sports footage.
 A collection of cybersecurity exercises.
 
 ## ![AI & decisions](./media/ai.png)
-
-### <img src="./media/projects/campaign-intelligent-agent.svg" width="32" height="32" align="middle" alt=""> &nbsp;[Cutoff](https://github.com/alankolett/Campaign-intelligent-agent)
-
-Compares ad plans city by city and shows when to leave budget unspent.
 
 ### <img src="./media/projects/iris-3.0.svg" width="32" height="32" align="middle" alt=""> &nbsp;[IRIS](https://github.com/alankolett/Iris-3.0)
 
@@ -73,10 +73,6 @@ Guides bank customers through onboarding and product selection.
 A prototype for ranking job candidates.
 
 ## ![Apps & tools](./media/apps.png)
-
-### <img src="./media/projects/mediqueue.svg" width="32" height="32" align="middle" alt=""> &nbsp;[MediQueue](https://github.com/alankolett/MediQueue)
-
-Estimates clinic wait times from the queue length and recent consultations.
 
 ### <img src="./media/projects/fluxdrive.svg" width="32" height="32" align="middle" alt=""> &nbsp;[FluxDrive](https://github.com/alankolett/FluxDrive)
 
