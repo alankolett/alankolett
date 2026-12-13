@@ -13,42 +13,78 @@
   </picture>
 </p>
 
-I’m **Alan Kolett**. I study cybersecurity at Symbiosis Skills and Professional University in Pune, India, and I’m a Cloud Security & Innovation Associate with AWS SBG.
+## ![About me](./media/profile.png)
 
-I build security tools and web apps. I’m especially interested in how to catch suspicious network activity early without flooding people with false alarms.
+I’m **Alan Kolett**. I study cybersecurity at Symbiosis Skills and Professional University in Pune, India, and I’m a **Cloud Security & Innovation Associate** with AWS SBG.
 
-**Tools** &nbsp; `Python` `TypeScript` `FastAPI` `React` `PostgreSQL` `Docker`
+I build web apps and security tools. I’m especially curious about what makes a warning useful to someone who has a few seconds to decide whether to click.
 
-## Selected work
+### What I’m working on
 
-[![Network forecasting, 20 seconds ahead](./media/studies/sentinel.jpg)](https://github.com/alankolett/Sentinel)
+- **Security** · I’m looking at how to spot suspicious activity early without flooding people with false alarms.
+- **Cloud & software** · I’m learning how to handle access and sensitive data in web apps, from the API to the database.
+- **Applied AI** · I’m experimenting with small language models for tasks where I can check the result independently.
 
-**[SENTINEL](https://github.com/alankolett/Sentinel)** &nbsp; Our model forecasts intrusions 20 seconds ahead. On one day of recorded traffic, it flagged **60.6% of infiltration windows** versus 13.5% for logistic regression at the same 5% false-positive budget.
+**My stack** &nbsp; `Python` `TypeScript` `FastAPI` `React` `PostgreSQL` `Docker`
 
-[![Campaign planning, the last $20](./media/studies/cutoff.jpg)](https://github.com/alankolett/Campaign-intelligent-agent)
+## ![Security](./media/security.png)
 
-**[Cutoff](https://github.com/alankolett/Campaign-intelligent-agent)** &nbsp; A simulated ad campaign met its overall target, but Seattle’s projected uninstall rate was 15% against a 12% cap. Cutoff switched plans and left **$20 unspent**.
+### <img src="./media/projects/phishguard-pro.svg" width="32" height="32" align="middle" alt=""> &nbsp;[PhishGuard Pro](https://github.com/alankolett/PhishGuard-Pro)
 
-[![Clinic software, fourth in line](./media/studies/queue.jpg)](https://github.com/alankolett/MediQueue)
+Checks links, emails and QR codes, then explains the warning signs.
 
-**[MediQueue](https://github.com/alankolett/MediQueue)** &nbsp; If you’re fourth in line, how long will you wait? MediQueue estimates that from **recent consultation times** and queue length. Socket.IO keeps patients and reception in sync.
+### <img src="./media/projects/sentinel.svg" width="32" height="32" align="middle" alt=""> &nbsp;[SENTINEL](https://github.com/alankolett/Sentinel)
 
-## More projects
+Tests 20-second intrusion forecasts using a day of recorded network traffic.
 
-**Security tools & exercises**<br>
-[PhishGuard Pro](https://github.com/alankolett/PhishGuard-Pro) · [TrustLens](https://github.com/alankolett/TrustLens) · [CodeAlpha](https://github.com/alankolett/codealpha_tasks)
+### <img src="./media/projects/trustlens.svg" width="32" height="32" align="middle" alt=""> &nbsp;[TrustLens](https://github.com/alankolett/TrustLens)
 
-**Files & digital rights**<br>
-[FluxDrive](https://github.com/alankolett/FluxDrive) · [Asset Hunter](https://github.com/alankolett/Asset-Hunter)
+Helps people spot common scams on their phones.
 
-**Banking & payments**<br>
-[FinSense AI](https://github.com/alankolett/FinSense-AI) · [PayPulse](https://github.com/alankolett/PayPulse)
+### <img src="./media/projects/asset-hunter.svg" width="32" height="32" align="middle" alt=""> &nbsp;[Asset Hunter](https://github.com/alankolett/Asset-Hunter)
 
-**Plan review & hiring**<br>
-[Permit AI](https://github.com/alankolett/permit_ai) · [TalentGraph](https://github.com/alankolett/TalentGraph)
+Tracks suspected misuse of sports footage.
 
-**IRIS versions**<br>
-[Iris AI](https://github.com/alankolett/Iris-ai) · [IRIS 2.0](https://github.com/alankolett/Iris-2.0) · [IRIS 3.0](https://github.com/alankolett/Iris-3.0)
+### <img src="./media/projects/codealpha_tasks.svg" width="32" height="32" align="middle" alt=""> &nbsp;[CodeAlpha](https://github.com/alankolett/codealpha_tasks)
+
+A collection of cybersecurity exercises.
+
+## ![AI & decisions](./media/ai.png)
+
+### <img src="./media/projects/campaign-intelligent-agent.svg" width="32" height="32" align="middle" alt=""> &nbsp;[Cutoff](https://github.com/alankolett/Campaign-intelligent-agent)
+
+Compares ad plans city by city and shows when to leave budget unspent.
+
+### <img src="./media/projects/iris-3.0.svg" width="32" height="32" align="middle" alt=""> &nbsp;[IRIS](https://github.com/alankolett/Iris-3.0)
+
+Pairs a Python backend with a TypeScript interface.<br>
+Earlier versions · [Iris AI](https://github.com/alankolett/Iris-ai) · [IRIS 2.0](https://github.com/alankolett/Iris-2.0)
+
+### <img src="./media/projects/permit_ai.svg" width="32" height="32" align="middle" alt=""> &nbsp;[Permit AI](https://github.com/alankolett/permit_ai)
+
+Checks building plans against local rules before submission.
+
+### <img src="./media/projects/finsense-ai.svg" width="32" height="32" align="middle" alt=""> &nbsp;[FinSense AI](https://github.com/alankolett/FinSense-AI)
+
+Guides bank customers through onboarding and product selection.
+
+### <img src="./media/projects/talentgraph.svg" width="32" height="32" align="middle" alt=""> &nbsp;[TalentGraph](https://github.com/alankolett/TalentGraph)
+
+A prototype for ranking job candidates.
+
+## ![Apps & tools](./media/apps.png)
+
+### <img src="./media/projects/mediqueue.svg" width="32" height="32" align="middle" alt=""> &nbsp;[MediQueue](https://github.com/alankolett/MediQueue)
+
+Estimates clinic wait times from the queue length and recent consultations.
+
+### <img src="./media/projects/fluxdrive.svg" width="32" height="32" align="middle" alt=""> &nbsp;[FluxDrive](https://github.com/alankolett/FluxDrive)
+
+Converts, inspects and protects files in one desktop app.
+
+### <img src="./media/projects/paypulse.svg" width="32" height="32" align="middle" alt=""> &nbsp;[PayPulse](https://github.com/alankolett/PayPulse)
+
+A finance app prototype built with TypeScript.
 
 ---
 
